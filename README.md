@@ -45,7 +45,7 @@ npm run dev
 - `src/data/timeline.js`: stops and depths
 - `blender`: Python scripts that build the models
 
-**Built with:** three.js, GLSL, Blender, Vite
+**Built with:** three.js, GLSL, Blender, Vite\
 **Made in:** December 2026
 
 [Türkçe](README.tr.md)
