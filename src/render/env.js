@@ -1,0 +1,33 @@
+import { Color, Matrix4, Vector3, Vector4 } from 'three'
+
+/** The one environment every material reads. scenes/Mood.js animates it along the dive. */
+export const env = {
+  uTime: { value: 0 },
+  uSunDir: { value: new Vector3(-0.28, 0.27, -0.92).normalize() },
+  uSunCol: { value: new Color(1.55, 1.18, 0.78) },
+  uSkyAmb: { value: new Color(0.40, 0.47, 0.55) },
+  uSunAbs: { value: new Vector3(0.3, 0.043, 0.021) },
+  uZenith: { value: new Color(0.24, 0.31, 0.37) },
+  uHorizon: { value: new Color(0.62, 0.60, 0.56) },
+  uAirDen: { value: 0.00055 },
+  uFogUp: { value: new Color() },
+  uFogMid: { value: new Color() },
+  uFogDn: { value: new Color() },
+  uAbs: { value: new Vector3(0.08, 0.03, 0.022) },
+  uFogDen: { value: 0.03 },
+  uLampPos: { value: new Vector3() },
+  uLampDir: { value: new Vector3(0, -1, 0) },
+  uLampCol: { value: new Color(0, 0, 0) },
+  uLampP: { value: new Vector4(Math.cos(0.3), Math.cos(0.52), 0.006, 0.6) },
+  uFillPos: { value: new Vector3() },
+  uFillCol: { value: new Color(0, 0, 0) },
+  uRimCol: { value: new Color(0, 0, 0) },
+  uRimDir: { value: new Vector3(0.4, 0.3, -0.85).normalize() },
+  uShadowTex: { value: null },
+  uShadowMat: { value: new Matrix4() },
+  uShadowP: { value: new Vector4(0, 1 / 1024, 0.05, 100) },
+  uTexNoise: { value: null },
+  uTexLace: { value: null },
+  uBio: { value: 0 },
+  uCaustic: { value: 1 },
+}
